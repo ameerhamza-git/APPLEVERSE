@@ -1,0 +1,67 @@
+
+.mainContainer{
+    height: 75vh;
+    width: 50%;
+    box-sizing: border-box;
+    display: flex;
+    justify-self: center;
+    margin-top: 3rem;
+    border-radius: 1.4rem;
+    overflow: hidden;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(30px);
+    box-shadow: inset 0px 0px 20px solid white;
+    border: 1px solid rgba(226, 226, 226, 0.2);
+    padding: 1rem;
+}
+.searchBar{
+    height: 2.7rem;
+    width: 50%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 1rem;
+    align-items: center;
+    border-radius: 1.4rem;
+    position: relative;
+    margin: auto;
+    top: 2rem;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+.rightHem{
+   height: 100%;
+   width: 18rem;
+   margin:0;
+   box-sizing: border-box;
+}
+.leftHem{
+   height: 100%;
+   width: 100%;
+}
+
+.mainContainer{
+    height: 75vh;
+    width: 50%;
+    box-sizing: border-box;
+    display: flex;
+    justify-self: center;
+    margin-top: 3rem;
+    border-radius: 1.4rem;
+    overflow: hidden;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(30px);
+    box-shadow: inset 0px 0px 20px solid white;
+    border: 1px solid rgba(226, 226, 226, 0.2);
+    padding: 1rem;
+}
+.rightHem{
+   height: 100%;
+   width: 18rem;
+   margin:0;
+   box-sizing: border-box;
+}
+.leftHem{
+   height: 100%;
+   width: 100%;
+}

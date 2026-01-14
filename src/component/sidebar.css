@@ -1,0 +1,46 @@
+h3{
+    font-size: 2rem;
+    margin-left: 1.4rem;
+    margin-top: 1.4rem;
+}
+.sideNav{
+    height: 100%;
+    width: 25%;
+    background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: inset 0px 0px 4px rgba(0, 0, 0, 0.215);
+    font-family: "jost";
+    
+}
+.rightHem{
+    display: flex;
+    flex-direction: column;
+    padding: .2rem;
+    padding-inline-start: 2rem;
+    font: white;
+
+}
+.drpItems{
+    height: 2rem;
+    width: 80%;
+    /* background-color: white; */
+    display: flex;
+    align-items: center;
+    padding: .2rem;
+    padding-inline-start: 1rem;    
+    box-sizing: border-box;
+}
+.drpItems:hover{
+     background: rgba(209, 198, 198, 0.338);
+     border-radius: .5rem;
+}
+
+.svgIcon{
+    height: .9rem;
+    width: .9rem;
+    /* background-color: black; */
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: .7rem;
+    filter: invert();
+}

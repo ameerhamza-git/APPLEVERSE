@@ -1,0 +1,835 @@
+#settingBox{
+  transform: scale(0);
+  display: none; 
+  transition: transform 0.3s ease-out;
+    height: 15rem;
+    width: 10rem;
+    border-radius: 1rem;
+    background: linear-gradient(165deg,rgba(154, 144, 144, 0.2),rgba(75, 74, 74, 0.3),rgba(0,0,0,.3));
+    backdrop-filter: blur(10px);
+    position: absolute;
+    left: 77rem;
+    bottom: 19rem;
+    transition: .3s ease-out;
+    padding: .5rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+   
+}
+#settingBox.show {
+  display: flex;
+  transform: scale(1);
+}
+
+#settingBox.show:hover {
+  transform: scale(1.2); /* Hover scaling now works! */
+}
+
+.settingInput{
+    outline: none;
+    border: none;
+    height: 2rem;
+    width: 9.2rem;
+    background-color: rgba(20, 19, 19, 0.8);
+    border-radius: .5rem;
+    /* border-bottom: 1px solid rgba(255, 255, 255, 0.3); */
+    box-shadow: inset 0px -1px 2px rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.427);
+    padding: 5%;
+    box-sizing: border-box;
+    margin-bottom: -1rem;
+    margin-top: 4rem;
+}
+/* /////////////////////////// APP STORE //////////////////////////////////// */
+#appStoreBox{
+   transform: scale(1);
+   transition: transform 0.3s ease-out;
+   height: 18rem;
+   width: 28rem;
+   border-radius: 1rem;
+   background: linear-gradient(175deg,rgba(47, 46, 46, 0.445),rgba(75, 73, 73, 0.559),rgba(0, 0, 0, 0.5));
+   backdrop-filter: blur(10px);
+   box-shadow:  0px 0px 10px rgba(237, 231, 231, 0.934);
+   box-shadow: inset 0px 0px 10px rgba(86, 85, 85, 0.751);
+   position: absolute;
+   left: 40rem;
+   bottom: 5rem;
+   transition: .3s ease-out;
+   padding: .5rem;
+   display: flex;
+   /* flex-direction: column; */
+   justify-content: center;
+   align-items: center;
+   z-index: 12;
+   display: none;
+}
+.apps{
+    height: 4rem;
+    width: 4rem;
+    background: linear-gradient(175deg,rgba(47, 46, 46, 0.445),rgba(0, 0, 0, 0.5));
+    backdrop-filter: blur(10px);
+    border-radius: 1rem;
+}
+#reactswitch{
+    width:auto;
+    margin: auto;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto auto auto auto;   
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;  
+    overflow-x: scroll;
+    padding-left: 20px;    
+    /* box-shadow: inset 0px 0px 40px rgba(1, 1, 1, 0.313); */
+}
+#reactswitch::-webkit-scrollbar{
+  display: none;
+}
+ 
+/* ///////////////////////////////////////////////////////////////////////// */
+/* ///////////////////////// FORM ////////////////////////////////////////// */
+/* From Uiverse.io by Smit-Prajapati */ 
+.container-form {
+  max-width: 300px;
+  background: linear-gradient(20deg,rgba(41, 39, 39, 0.5),rgba(75, 74, 74, 0.5),rgba(0,0,0,.5));
+    backdrop-filter: blur(30px);
+  
+  border-radius: 40px;
+  padding: 35px;
+  border: 5px solid rgba(245, 242, 242, 0.1);
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.heading-form {
+  text-align: center;
+  font-weight: 900;
+  font-size: 30px;
+  color: rgb(16, 137, 211);
+}
+
+.form {
+  margin-top: 20px;
+}
+
+.form .input {
+  
+  width: 100%;
+  background-color: rgba(20, 19, 19, 0.8);
+    box-shadow: inset 0px -1px 2px rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.427);
+  border: none;
+  padding: 15px 20px;
+  position: relative;
+  right: 1rem;
+  border-radius: 20px;
+  margin-top: 15px;
+  border-inline: 0px solid transparent;
+}
+
+.form .input::-moz-placeholder {
+  color: rgb(170, 170, 170);
+}
+
+.form .input::placeholder {
+  color: rgb(170, 170, 170);
+}
+
+.form .input:focus {
+  outline: none;
+  border-inline: 2px solid rgba(233, 230, 230, 0.1);
+}
+
+.form .forgot-password {
+  display: block;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.form .forgot-password a {
+  font-size: 11px;
+  color: #cfdee8;
+  text-decoration: none;
+}
+
+.form .login-button {
+  display: block;
+  width: 100%;
+  font-weight: bold;
+  background:  rgb(1, 2, 2) ;
+  color: rgba(255, 255, 255, 0.792);
+  padding-block: 15px;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: 0px 0px 20px rgba(126, 126, 126, 0.878);
+  border: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.form .login-button:hover {
+  transform: scale(1.03);
+}
+
+.form .login-button:active {
+  transform: scale(0.95);
+  box-shadow: rgba(133, 189, 215, 0.8784313725) 0px 15px 10px -10px;
+}
+
+.social-account-container {
+  margin-top: 25px;
+}
+
+.social-account-container .title {
+  display: block;
+  text-align: center;
+  font-size: 10px;
+  color: rgb(170, 170, 170);
+}
+
+.social-account-container .social-accounts {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.social-account-container .social-accounts .social-button {
+  background: linear-gradient(45deg, rgb(0, 0, 0) 0%, rgb(184, 9, 9) 100%);
+  border: 5px solid rgba(255, 255, 255, 0.1);
+  padding: 5px;
+  border-radius: 50%;
+  width: 40px;
+  aspect-ratio: 1;
+  display: grid;
+  place-content: center;
+  box-shadow: rgba(133, 189, 215, 0.8784313725) 0px 12px 10px -8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.social-account-container .social-accounts .social-button .svg {
+  fill: rgb(230, 230, 230);
+  margin: auto;
+  transform: scale(.8);
+}
+
+.social-account-container .social-accounts .social-button:hover {
+  transform: scale(1.2);
+}
+
+.social-account-container .social-accounts .social-button:active {
+  transform: scale(0.9);
+}
+
+.agreement {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.agreement a {
+  text-decoration: none;
+  color: #0099ff;
+  font-size: 9px;
+}
+#formBox{
+  transform: scale(.8);
+  position: absolute;
+  bottom: 7rem;
+  left: 10rem;
+  display: none;
+}
+/* ///////////////////////////////////////////////////////////////////////// */
+
+
+/* ////////////////////////// MODE TOGGLE/////////////////////////////////// */
+/* From Uiverse.io by Pradeepsaranbishnoi */ 
+/* GENERAL */
+
+.credit {
+  position: fixed;
+  right: 2rem;
+  bottom: 2rem;
+  color: white;
+}
+
+.credit a {
+  color: inherit;
+}
+
+/* Main Circle */
+.main-circle {
+  width: 40rem;
+  height: 40rem;
+  border-radius: 100%;
+  background: linear-gradient(40deg, #FF0080,#FF8C00 70%);
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  -webkit-transform: translate(-50%, -70%);
+  -ms-transform: translate(-50%, -70%);
+  transform: translate(-50%, -70%)
+}
+
+/* Phone */
+.phone {
+  position: relative;
+  z-index: 2;
+  width: 18rem;
+  height: 17rem;
+  background-color: inherit;
+  -webkit-box-shadow: 0 4px 35px rgba(0,0,0,.1);
+  box-shadow: 0 4px 35px rgba(0,0,0,.1);
+  border-radius: 40px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+
+
+/* Top */
+.app{
+    transform: scale(.5);
+    border-radius: 15%;
+    border: 1px solid rgba(255, 255, 255, 0.247);
+    box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.1);
+    margin-bottom: -.5rem;
+}
+.menu {
+/*   background-color: blue; */
+  font-size: 80%;
+  opacity: .4;
+  padding: .8rem 1.8rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.icons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-top: .5rem;
+}
+
+.battery {
+  width: .85rem;
+  height: .45rem;
+  background-color: black;
+}
+
+.network {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 6.8px 7.2px 6.8px;
+  border-color: transparent transparent black transparent;
+  -webkit-transform: rotate(135deg);
+  -ms-transform: rotate(135deg);
+  transform: rotate(135deg);
+  margin: .12rem .5rem;
+}
+
+/* Middle */
+.content {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  margin: auto;
+  text-align: center;
+  width: 70%;
+  -webkit-transform: translateY(5%);
+  -ms-transform: translateY(5%);
+  transform: translateY(5%);
+}
+
+.circle {
+  position: relative;
+  border-radius: 100%;
+  width: 8rem;
+  height: 8rem;
+  background: linear-gradient(40deg, #FF0080,#FF8C00 70%);
+  margin: auto;
+}
+
+.crescent {
+  position: absolute;
+  border-radius: 100%;
+  right: 0;
+  width: 6rem;
+  height: 6rem;
+  background: white;
+  -webkit-transform: scale(0);
+  -ms-transform: scale(0);
+  transform: scale(0);
+  -webkit-transform-origin: top right;
+  -ms-transform-origin: top right;
+  transform-origin: top right;
+  -webkit-transition: -webkit-transform .6s cubic-bezier(0.645, 0.045, 0.355, 1);
+  transition: -webkit-transform .6s cubic-bezier(0.645, 0.045, 0.355, 1);
+  transition: transform .6s cubic-bezier(0.645, 0.045, 0.355, 1);
+  transition: transform .6s cubic-bezier(0.645, 0.045, 0.355, 1), -webkit-transform .6s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+label, .toggle {
+  height: 2.8rem;
+  border-radius: 100px;
+}
+
+label {
+  width: 100%;
+  background-color: rgba(0,0,0,.1);
+  border-radius: 100px;
+  position: relative;
+  margin: 1.8rem 0 4rem 0;
+  cursor: pointer;
+}
+
+.toggle {
+  position: absolute;
+  width: 50%;
+  background-color: #fff;
+  -webkit-box-shadow: 0 2px 15px rgba(0,0,0,.15);
+  box-shadow: 0 2px 15px rgba(0,0,0,.15);
+  -webkit-transition: -webkit-transform .3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition: -webkit-transform .3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition: transform .3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition: transform .3s cubic-bezier(0.25, 0.46, 0.45, 0.94), -webkit-transform .3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.names {
+  font-size: 90%;
+  
+  font-weight: bolder;
+  color: black;
+  width: 65%;
+  margin-left: 17.5%;
+  /* margin-top: 6.5%; */
+  position: absolute;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.dark {
+  opacity: .5;
+}
+
+.mark {
+  border-radius: 100px;
+  background-color: black;
+}
+
+.time {
+  color: black;
+}
+/* -------- Switch Styles ------------*/
+[type="checkbox"] {
+  display: none;
+}
+/* Toggle */
+[type="checkbox"]:checked + .app .toggle {
+  -webkit-transform: translateX(100%);
+  -ms-transform: translateX(100%);
+  transform: translateX(100%);
+  background-color: #34323D;
+}
+
+[type="checkbox"]:checked + .app .dark {
+  opacity: 1;
+  color: white;
+}
+
+[type="checkbox"]:checked + .app .light {
+  opacity: 1;
+  color: white;
+}
+/* App */
+[type="checkbox"]:checked + .app .body {
+  background-color: #0000006e;
+  backdrop-filter: blur(10px);
+  color: white;
+  
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.187);
+}
+/* Circle */
+[type="checkbox"]:checked + .app .crescent {
+  -webkit-transform: scale(1);
+  -ms-transform: scale(1);
+  transform: scale(1);
+  background: #000000f7;
+}
+
+[type="checkbox"]:checked + .app .circle {
+  background: linear-gradient(40deg, #8983F7, #A3DAFB 70%);
+}
+
+[type="checkbox"]:checked + .app .main-circle {
+  background: linear-gradient(40deg, #8983F7, #A3DAFB 70%);
+}
+
+[type="checkbox"]:checked + .time {
+  color: white;
+}
+
+[type="checkbox"]:checked + .app .body .phone .menu .time {
+  color: white;
+}
+
+[type="checkbox"]:checked + .app .body .phone .menu .icons .network {
+  border-color: transparent transparent white transparent;
+}
+
+[type="checkbox"]:checked + .app .body .phone .menu .icons .battery {
+  background-color: white;
+}
+
+[type="checkbox"]:checked + .app .body {
+  border-radius: 40px;
+  ;
+}
+
+.menu {
+/*   background-color: blue; */
+  font-size: 80%;
+  opacity: .4;
+  padding: .8rem 1.8rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+  -ms-flex-pack: justify;
+  justify-content: space-between;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+/* ///////////////////////////////////////////////////////////////////////// */
+
+/* //////////////////////// MUSIC APP /////////////////////////////////////// */
+/* From Uiverse.io by ahmed150up2 */ 
+.main {
+ background: linear-gradient(165deg,rgba(154, 144, 144, 0.3),rgba(75, 74, 74, 0.4),rgba(0,0,0,.5));
+    backdrop-filter: blur(20px);
+  padding: 1em;
+  padding-bottom: 1.1em;
+  border-radius: 40px;
+  margin: 1em;
+}
+
+.loader {
+  display: flex;
+  flex-direction: row;
+  height: 4em;
+  padding-left: 1em;
+  padding-right: 1em;
+  transform: rotate(180deg);
+  justify-content: right;
+  border-radius: 10px;
+  transition: .4s ease-in-out;
+}
+
+.loader:hover {
+  cursor: pointer;
+  background-color: lightgray;
+}
+
+.currentplaying {
+  display: flex;
+  margin: 1em;
+}
+
+.soundcloud {
+  width: 50px;
+  height: 50px;
+  margin-right: 0.6em;
+}
+
+.heading1{
+  color: black;
+  font-size: 1.1em;
+  font-weight: bold;
+  align-self: center;
+}
+
+.loading {
+  display: flex;
+  margin-top: 1em;
+  margin-left: 0.3em;
+}
+
+.load {
+  width: 2px;
+  height: 33px;
+  background-color: #ff8800;
+  animation: 1s move6 infinite;
+  border-radius: 5px;
+  margin: 0.1em;
+}
+
+.load:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.load:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.load:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.play {
+  position: relative;
+  left: 0.35em;
+  height: 1.6em;
+  width: 1.6em;
+  clip-path: polygon(50% 50%, 100% 50%, 75% 6.6%);
+  background-color: black;
+  transform: rotate(-90deg);
+  align-self: center;
+  margin-top: 0.7em;
+  justify-self: center;
+}
+
+.albumcover {
+  position: relative;
+  margin-right: 1em;
+  height: 40px;
+  width: 40px;
+  background-color: rgb(233, 232, 232);
+  align-self: center;
+  border-radius: 5px;
+}
+
+.song {
+  position: relative;
+  transform: rotate(180deg);
+  margin-right: 1em;
+  color: black;
+  align-self: center;
+}
+
+.artist {
+  font-size: 0.6em;
+}
+
+@keyframes move6 {
+  0% {
+    height: 0.2em;
+  }
+
+  25% {
+    height: 0.7em;
+  }
+
+  50% {
+    height: 1.5em;
+  }
+
+  100% {
+    height: 0.2em;
+  }
+}
+
+#musicBox{
+  box-sizing: border-box;
+  transform: scale(.5);
+  position: absolute;
+  top: 10rem;
+  left: 10rem;
+  display: none;
+}
+/* ///////////////////////////////////////////////////////////////////////// */
+#weatherBox{
+  display: none;
+    height: 18rem;
+    width: 13.5rem;
+    border-radius: 1.8rem;
+    background: linear-gradient(165deg,rgba(154, 144, 144, 0.2),rgba(75, 74, 74, 0.3),rgba(0,0,0,.3));
+    backdrop-filter: blur(10px);
+    position: absolute;
+    left: 77rem;
+    bottom: 19rem;
+    transition: .2s ease-out;
+    padding: .5rem;
+    /* display: flex; */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    color: white;
+}
+#weatherBox:hover{
+   transform: scale(1.1);
+}
+#weatherBoxContainer{
+   display: grid;
+   grid-template-columns: auto auto;
+   gap: .32rem;
+   margin-top: -10px;
+   cursor: default;
+}
+.weatherBoxItem:hover{
+background: rgba(110, 109, 109, 0.637);
+}
+
+.weatherBoxItem{
+    height: 3.5rem;
+    width: 5.8rem;
+    border-radius: 1.1rem;
+    background: rgba(76, 75, 75, 0.589);
+    /* backdrop-filter: blur(50px); */
+    box-sizing: border-box;
+    padding: 0px;
+}
+.weatherBoxItem p{
+  font-size: 12px !important;
+  position: relative !important;
+}
+#weatherBox p{
+  position: absolute;
+  
+}
+#weatherBox p:nth-child(1){
+  font-size: 15px;
+  top: 3px;
+  left: 20px;
+}
+#weatherBox p:nth-child(2){
+  font-size: 10px;
+  font-weight: 100;
+  color: rgba(255, 255, 255, 0.651);
+  top: 32px;
+  left: 20px;
+}
+#weatherBox p:nth-child(3){
+  font-size: 40px;
+  top: -35px;
+  right: 30px;
+}
+#weatherBox p:nth-child(4){
+  font-size: 10px;
+  top: 8px;
+  right: 22px;
+  color: rgba(255, 255, 255, 0.651);
+}
+#p10{
+  font-size: 8px;
+  color: rgba(255, 255, 255, 0.3);
+  font-weight: 100;
+  text-align: center;
+  width: 180px;
+  position: absolute;
+  bottom: 20px;
+}
+.weatherIcon{
+  height: 11px;
+  filter: invert();
+  opacity: .4 !important;
+  margin-top: 1rem;
+}
+.weatherSpan{
+  display: flex;  
+  align-items: center;
+  /* justify-content: center; */
+  height: 20px;
+  /* background-color: grey; */
+  color: white !important;
+  gap: 1rem;
+  padding-left: 1rem;
+  
+
+}
+.weatherPts{
+  margin-top: -1.5rem;
+}
+.whur{
+  color: rgba(255, 255, 255, 0.475) !important;
+  margin-bottom: 4rem !important;
+  margin-left: -2rem;
+
+}
+#appletv{
+  transform: scale(0);
+  display: none;
+  position: absolute;
+  top: 3rem;
+  left: 38rem;
+  z-index: 21;
+  transition: 1s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: red; */
+ width: 60rem;
+ box-sizing: border-box;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+
+}
+#appletv.show {
+  display: flex;
+  transform: scale(0.8);
+}
+
+#appletv.show:hover {
+  transform: scale(0.81); /* Hover scaling now works! */
+}
+
+#applemusic{
+  transform: scale(.8);
+  display: none;
+  position: absolute;
+  top: 3rem;
+  left: 38rem;
+  z-index: 21;
+  transition: .5s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: red;
+ width: 60rem;
+ box-sizing: border-box;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+#applemusic.show {
+  display: flex;
+  transform: scale(0.8);
+}
+
+#applemusic.show:hover {
+  transform: scale(0.81); /* Hover scaling now works! */
+}

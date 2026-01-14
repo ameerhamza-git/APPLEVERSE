@@ -1,0 +1,43 @@
+#candleGraph{
+ position: absolute;
+ /* background-color: black; */
+ height: 3rem;
+ width: 3.3rem;
+ margin-right: 27px;
+ z-index: 0;
+ 
+}
+#ecgCanvas{
+ position: absolute;
+ /* background-color: black; */
+ height: 3rem;
+ width: 3.3rem;
+ margin-right: 27px;
+ z-index: 0;
+}
+#heartwaveOrgan{
+    position: absolute;
+    /* background-color: rgba(0, 0, 0, 0.674); */
+    height: 50%;
+    width: 95%;
+    top: 30px;
+    right: 2px;
+}
+#waveCanvas{
+ position: absolute;
+ /* background-color: black; */
+ height: 3rem;
+ width: 3.3rem;
+ margin-right: 29px;
+ margin-top: 88px;
+ z-index: 0;
+}
+#edgeCanvas{
+ position: absolute;
+ /* background-color: black; */
+ height: 3rem;
+ width: 3.3rem;
+ margin-right: 29px;
+ margin-top: 88px;
+ z-index: 0;
+}

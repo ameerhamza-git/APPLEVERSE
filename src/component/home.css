@@ -1,0 +1,129 @@
+.homeContainer{
+    height: 20rem;
+    width: 35rem;
+    /* border: 2px solid red ; */
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 4rem;
+    gap: 1.3rem;
+
+}
+.appIcon {
+    height: 5rem;
+    width: 5rem;
+    border-radius: 100%;
+    background-color: rgba(255, 255, 255, 0.1);
+    background-size: cover;
+    perspective: 1000px;
+    transition: transform 0.05s ease, box-shadow 0.2s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.appIcon:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.4);
+    z-index: 10;
+}
+.appIcon:active {
+    transform: scale(1.04);
+    box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.4);
+    z-index: 10;
+}
+.appTitle{
+    margin-top: 5.2rem;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    color: white;
+    font-size: 10px;
+    font-weight: 100;
+}
+
+
+.outerRow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 2px solid black;
+    gap:  4rem;
+}
+.middleRow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 2px solid black;   
+    gap:  4rem;
+}
+
+#appleTv{
+    background-image: url('https://sm.ign.com/ign_nordic/cover/a/apple-tv-p/apple-tv-plus_gda4.jpg');
+    background-size: 5.7rem;
+    background-position: center;
+}
+#music{
+   background-image: url('https://cdn-icons-png.flaticon.com/128/12165/12165108.png');
+   background-size: 4.8rem;
+    background-position: center;
+}
+#mindFulness{
+   background-image: url('https://thumbs.dreamstime.com/b/mobile-307043555.jpg');
+   background-size: 6.3rem;
+    background-position: center;
+}
+#settings{
+   background-image: url('https://thumbs.dreamstime.com/b/mobile-307043554.jpg?w=768');
+   background-size: 6.3rem;
+    background-position: center;
+}
+#freeForm{
+    background-image: url('https://static.wikia.nocookie.net/logopedia/images/d/db/Freeform-visionOS.png');
+   background-size: 5rem;
+    background-position: center;
+}
+#safari{
+     background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmOLLQyiYDUNU5xoDwkF3FELs0rUxzGga9Jw&s');
+   background-size: 5rem;
+    background-position: center;
+}
+#gallery{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS04z-gayrdkLHxLepicqUdwzT7K9y4DvKkUT8t4OK64UaZKgDEfzdeTyLQzDnsTxFPEyg&usqp=CAU');
+   background-size: 4.5rem;
+    background-position: center;
+}
+#notes{
+    background-image: url('https://thumbs.dreamstime.com/b/mobile-307043549.jpg');
+   background-size: 6.2rem;
+    background-position: center;
+}
+#appStore{
+    background-image: url('https://developer.apple.com/assets/elements/icons/app-store-vision/app-store-vision-128x128_2x.png');
+   background-size: 5rem;
+    background-position: center;
+}
+#mail{
+    background-image: url('https://preview.redd.it/fun-fact-the-new-mail-icon-includes-apples-address-written-v0-dvxkdel4qc6f1.png?width=1023&format=png&auto=webp&s=0977ceb1b990f27ebe08332b0a7780faf399ba2e');
+   background-size: 8rem;
+    background-position: center;
+}
+#messages{
+    background-image: url('https://support.apple.com/content/dam/edam/applecare/images/en_US/psp_heros/mini-hero-messages.png');
+   background-size: 5.3rem;
+    background-position: center;
+}
+#keyNotes{
+    background-image: url('https://www.clipartmax.com/png/middle/114-1140561_keynote-icon-keynote-icon-png.png');
+   background-size: 10rem;
+    background-position: center;
+}
+#otherApps{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmr6FDyCexq5jBql3Fsjp4Yk1KuSeG9sb38Q&s');
+   background-size: 9.2rem;
+    background-position: center;
+}

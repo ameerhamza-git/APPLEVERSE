@@ -1,0 +1,155 @@
+.carasoulContainer {
+    margin: auto;
+    margin-top: 5rem;
+    height: 60vh;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    perspective: 1000px; /* Adds 3D perspective */
+}
+
+
+.carasoulItem {
+    height: 23rem;
+    width: 17rem;
+    border-radius: 1.5rem;
+    background: rgba(255,255,255,.5);
+    border: 1px solid rgba(242, 236, 236, 0.61);
+    padding: .1rem;
+    box-sizing: border-box;
+    position: absolute;
+    color: rgb(8, 8, 8);
+    font-size: 3rem;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* background-position: center; */
+    align-items: center;
+    transition: all 0.5s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.profileName{
+    font-size: 1.5rem;
+    position: absolute;
+    bottom: 40px;
+    /* left: 15px; */
+    color: white;
+    background-color: rgba(59, 38, 38, 0.1) ;
+    backdrop-filter: blur(10px);
+    padding-left: 2rem;
+    height: 2rem;
+    width: 100%;
+}
+.profileNameInfo{
+    font-size: .6rem;
+    position: absolute;
+    bottom: 24.6px;
+    width: 100%;
+    /* left: 17px; */
+    padding-left: 2.2rem;
+    background-color: rgba(59, 38, 38, 0.1) ;
+    height: 1rem;
+    color: white;
+    backdrop-filter: blur(10px);
+}
+
+.carasoulContainer button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.8);
+    border: none;
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 10px;
+}
+.carasoulItem.inactive {
+  filter: blur(1px) grayscale(90%);
+  opacity: .3;
+  transition: all 0.5s ease;
+}
+
+.carasoulItem {
+  transition: all 0.5s ease;
+}
+
+
+#prevBtn {
+    left: -60px;
+}
+
+#nextBtn {
+    right: -60px;
+}
+
+.carasoulNavBar{
+    height: 3.7rem;
+    width: 20%;
+    box-sizing: border-box;
+    background: rgba(247, 247, 247, 0.299);
+    backdrop-filter: blur(1000px);
+    border-radius: 1.55rem;
+    margin: auto;
+    display: flex;
+    padding-inline: 1rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.carasoulProfileInfo{
+    height: 2.85rem;
+    width: 2.8rem;
+    border-radius: 1.1rem;
+    background: rgba(247, 247, 247, 0.046);
+    backdrop-filter: blur(1px);
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.carasoulBtn{
+    height: 1.2rem;
+    width: 1.2rem;
+    border-radius: 100%;
+    background-color: rgba(167, 165, 165, 0.313);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+
+}
+.carasoulSearchBtn{
+    height: 1.5rem;
+    width: 1.5rem;
+    border-radius: 100%;
+    background-color: rgba(167, 165, 165, 0.313);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.carasoulInfo{
+    height:3rem;
+    width: 4.2rem;
+}
+.carasoulInfo span:nth-child(1){
+   font-size: 8px;
+   position: relative;
+   top: -1.2px;
+}
+.carasoulInfo span:nth-child(2){
+   font-size: 7px;
+   position: relative;
+   top: -2px;
+}
+.carasoulInfo span:nth-child(3){
+   font-size: 7px;
+   position: relative;
+   top: -11.5px;
+}

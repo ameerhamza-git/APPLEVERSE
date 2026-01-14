@@ -1,0 +1,185 @@
+.toggleMenu{
+   width: 80%;
+   margin-left: 3.9rem;
+   height: 2.2rem;
+   /* background-color: rgba(255, 255, 255, 0.534); */
+   display: flex;
+   box-sizing: border-box;
+   align-items: center;
+   gap: .4rem;
+}
+.toggleOpt{
+   width: 4.5rem;
+   height: 1.7rem;
+   border-radius: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.126);
+   box-shadow: inset 0px 0px 1px rgba(255, 255, 255, 0.126);
+   display: flex;
+   font-size: 9px ;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.toggleOpt:hover{
+   background-color: rgb(120, 119, 119);
+}
+.sideMenu{
+   width: 12%;
+   height: 100%;
+   position: relative;
+   bottom: 2.2rem;
+   /* background-color: rgba(255, 255, 255, 0.534); */
+   display: flex;
+   flex-direction: column;
+   box-sizing: border-box;
+   align-items: center;
+   justify-content: space-between;
+}
+/* .logo{
+   background-image: url('https://cdn-icons-png.flaticon.com/128/5968/5968227.png');
+   background-size: 25px;
+   background-position: center;
+   background-repeat: no-repeat;
+   height: 2rem;
+   width: 2rem;
+   margin-top: .2rem;
+} */
+.sideOpts{
+   width: 1.7rem;
+   height: 1.7rem;
+   border-radius: 2rem;
+   /* background-color: rgba(255, 255, 255, 0.064);
+   backdrop-filter: blur(100px);
+   box-shadow: inset 0px 0px 1px rgba(255, 255, 255, 0.315); */
+     border: 1px solid rgba(255, 255, 255, 0.126);
+   box-shadow: inset 0px 0px 1px rgba(255, 255, 255, 0.126);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.sideOpts:hover{
+   background-color: rgb(120, 119, 119);
+}
+.heading{
+   font-size: 2.3rem;
+   position: relative;
+   bottom: 23.5rem;
+   left: 4rem;
+   
+}
+.organContainer{
+    height: 15rem;
+    width: 14rem;
+    /* background-color: black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 23.5rem;
+    left: 4rem;
+}
+#mainOrgan{
+   height: 16rem;
+   margin-right: 1.5rem;
+   z-index: 1;
+}
+.organRead{
+   height: 4rem;
+   width: 5rem;
+   border-radius: .5rem;
+   background-color: rgba(220, 201, 201, 0.1);
+   backdrop-filter: blur(10px);
+   box-shadow: inset 0px 0px 1px rgba(255, 255, 255, 0.1);
+   position: absolute;
+   left: 1rem;
+   bottom: 1rem;
+   display: flex;
+   justify-content: left;
+   align-items: start;
+   padding: .5rem;
+   padding-left: .6rem;
+   box-sizing: border-box;
+   z-index: 2;
+}
+.backCircle{
+   height: 12.5rem;
+   width: 12.5rem;
+   border-radius: 100%;
+   /* background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px); */
+    box-shadow: inset 0px 0px 10px rgba(255, 255, 255, 0.126);
+   position: absolute;
+   top: 2rem;
+   left: .3rem;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.backCircle2{
+   height: 10.5rem;
+   width: 10.5rem;
+   border-radius: 100%;
+   background-color: rgba(220, 201, 201, 0.1);
+   backdrop-filter: blur(10px);
+   z-index: 0;
+}
+.pulsatingDot{
+   position: absolute;
+   height: 1.2rem;
+   width: 1.2rem;
+   border-radius: 100%;
+   background-color: rgba(200, 193, 193, 0.6);
+   backdrop-filter: blur(10px);
+   z-index: 3;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.pulsatingDot2{
+   position: absolute;
+   height: .5rem;
+   width: .5rem;
+   border-radius: 100%;
+   background-color: rgb(253, 253, 253);
+   z-index: 3;
+}
+#dot1{
+   
+   position: absolute;
+   left: 5.7rem;
+   bottom: 10rem;
+   padding: 1px;
+}
+#dot2{
+   
+   position: absolute;
+   left: 4.6rem;
+   bottom: 6.5rem;
+   padding: 1.2px;
+}
+#dot3{
+   
+   position: absolute;
+   left: 8.2rem;
+   bottom: 2.5rem;
+   padding: .5px;
+}
+#dot4{
+   
+   position: absolute;
+   left: 1.5rem;
+   bottom: 4.5rem;
+   padding: 0px;
+}
+#heart{
+   background-image: url('assets/mainorgan.png');
+   background-size: 5.5rem;
+   background-repeat: no-repeat;
+   background-position: center;
+}
+#liver{
+   background-image:url('assets/mainorgan.png');
+   background-size: 5.5rem;
+   background-repeat: no-repeat;
+   background-position: center;
+}

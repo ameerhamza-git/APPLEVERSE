@@ -1,0 +1,256 @@
+
+.mainContainer-music{
+    height: 70vh;
+    width: 60%;
+    box-sizing: border-box;
+    display: flex;
+    justify-self: center;
+    margin-top: 3rem;
+    border-radius: 2rem;
+    overflow: hidden;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0px 0px 1px solid white;
+    border: 1px solid rgba(226, 226, 226, 0.2);
+    font-family: "jost";
+    color: white;
+}
+
+
+.profileBar{
+    height: 40%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: inset 0px 0px 4px rgba(0, 0, 0, 0.215);
+    /* background-color: white; */
+    /* position: relative;
+    left: 2rem;
+    top: 3rem; */
+    border-radius: .6rem;
+    margin-bottom: .5rem;
+    box-sizing: border-box;
+    overflow: hidden;
+    
+}
+#artistStats{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 1rem;
+    left: 1.5rem;
+    box-sizing: border-box;
+    height: 70%;
+    /* background-color: red; */
+    width: 35%;
+    /* overflow: hidden; */
+    line-height: .5rem;
+    font-family: "jost";
+}
+span{
+    font-size: 15px ;
+}
+h2{
+    font-size: 3rem;
+    margin-bottom: 1.8rem;
+}
+.artistName{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    
+    margin-top: 1.3rem;
+    margin-left: 1.5rem ;
+}
+.leftBar{
+    height: 60vh;
+    width: 3%;
+    /* background-color: black; */
+    box-sizing: border-box;
+    display: block;
+    border-radius: .7rem;
+    overflow: hidden;
+}
+.Bar1{
+    height: 10%;
+    width: 100%;
+     background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: inset 0px 0px 4px rgba(0, 0, 0, 0.215);
+    font-family: "jost";
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+    padding: .3rem;
+     padding-inline: 1.3rem;
+    box-sizing: border-box;
+    border-radius: .6rem;
+    margin-bottom: 1rem;
+}
+.grp{
+    display: flex;
+    gap: .5rem;
+}
+.playBtn{
+    height: 1.6rem;
+    width: 4rem;
+    background-color: #29a915 ;
+    border-radius: .9rem;
+    font-size: .65rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "ubuntu";
+    
+}
+.followBtn{
+    height: 1.6rem;
+    width: 3.5rem;
+    background-color: rgb(118, 120, 118) ;
+    border-radius: .9rem;
+    font-size: .65rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "ubuntu";
+}
+#rightHem{
+     /* background-color: rgba(255, 255, 255, 0.457); */
+     height: 97%;
+     width: 73%;
+     display: flex;
+     flex-direction: column;
+     box-sizing: border-box;
+     position: relative;
+     left: .4rem;
+     top: .35rem;
+     padding: 1rem;
+}
+#paginationBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: .6rem;
+}
+
+.navBtnGroup{
+    height: 1.7rem;
+    width: 5rem;
+    /* background-color: white; */
+    display: flex;
+    gap: .5rem;
+    margin-bottom: .2rem;
+    
+}
+.navBtn{
+    height: 2rem;
+    width: 2rem;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: inset 0px 0px 4px rgba(0, 0, 0, 0.215);
+    
+    background-position: center;
+    background-size: 12px;
+    background-repeat: no-repeat ;
+}
+.userId{
+    height: 1.5rem;
+    width: 5rem;
+    background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: inset 0px 0px 4px rgba(0, 0, 0, 0.215);
+    border-radius: .3rem;
+    font-size: .65rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "ubuntu";
+}
+#popularSec{
+    height: 10rem;
+    width: 100%;
+    /* background-color: white; */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: .1rem;
+    font-family: "jost";
+}
+
+.songBar{
+    height: 34%;
+    width: 100%;
+    /* background-color: rgba(4, 40, 28, 0.539); */
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    padding: .2rem;
+    padding-inline-end: 2rem;
+    justify-content: space-between;
+}
+.songBar:hover{
+    
+    background-color: rgba(255, 251, 251, 0.2);
+    border-radius: 1rem;
+}
+.posterImg{
+    height: 2.8rem;
+    width: 2.8rem;
+    /* background-color: black; */
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: .4rem;
+}
+.likeBtn{
+    height: .7rem;
+    width:  .8rem;
+    padding: .2rem;
+    box-sizing: border-box;
+    /* background-color: black; */
+    background-image: url('https://cdn-icons-png.flaticon.com/128/535/535285.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: invert();
+}
+.grpSongRight{
+    display: flex;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+}
+.grpSongLeft{
+    display: flex;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+}
+#verified{
+    height: 1.3rem;
+    /* width: 1.2rem; */
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    top: .39rem;
+    margin-right: .2rem;
+    right: .1rem;
+}
+#mount{
+    position: absolute;
+    height: 15rem;
+    left: 15rem;
+    bottom: -6.5rem;
+    /* width: 100%; */
+}
+/* #sia{
+    position: absolute;
+    height: 12rem;
+    width: fit-content;
+    bottom: -1.1rem;
+    left: 12rem;
+    z-index: 2;
+} */

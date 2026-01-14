@@ -1,0 +1,303 @@
+#Instagram-container{
+    height: 85vh;
+    width: 140ch;
+    border: 2px solid red;
+    display: flex;
+    box-sizing: border-box;
+    position: absolute;
+    z-index: 22;
+    margin-left: 15rem ;
+    margin-top: 3rem;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    display: none;
+}
+#instaProfileBar{
+    height: 90%;
+    width: 21%;
+    background: linear-gradient(165deg,rgba(216, 186, 186, 0.2),rgba(119, 117, 117, 0.3),rgba(0,0,0,.3));
+    backdrop-filter: blur(10px);
+    border-radius: 2rem;
+}
+#instaFeedBar{
+    height: 90%;
+    width: 28%;
+    background: linear-gradient(165deg,rgba(248, 247, 247, 0.2),rgba(75, 74, 74, 0.3),rgba(0,0,0,.3));
+    backdrop-filter: blur(10px);
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#instaDmBar{
+    height: 90%;
+    width: 21%;
+    background: linear-gradient(165deg,rgba(154, 144, 144, 0.2),rgba(75, 74, 74, 0.3),rgba(0,0,0,.3));
+    backdrop-filter: blur(10px);
+    border-radius: 2rem;
+}
+/* //////////////////////////// */
+#instaLogo{
+    height: 3rem;
+    width: 10rem;
+    /* background-color: black; */
+    margin-top: 1rem;
+    background-image: url('assets/pngegg.png');
+    /* filter: invert(); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: 7rem;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#storiesBar{
+    height: 5.2rem;
+    width: 100%;
+    margin-top: 0.1rem;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 1rem;
+    overflow-x: scroll;
+    gap: .8rem;
+    /* background-color: blueviolet; */
+    padding: 1px;
+    padding-left: 20px;
+}
+
+#storiesBar::-webkit-scrollbar{
+    display: none;
+}
+#storiesBar .storyCnt{
+   
+    height: 10rem;
+    width: 4rem;
+     background-color: rgb(157, 7, 7);
+    display: flex;
+    box-sizing: border-box;
+}
+.storyContainer{
+    height: 100%;
+    width: 22%;
+    /* background-color: black; */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.storyRing{
+    height: 3.5rem;
+    width: 3.5rem;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3px;
+}
+.storyDp{
+   height: 100%;
+    width: 100%;
+    /* background-color: pink; */
+    border-radius: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.imgCenter{
+   width: 100%;
+   height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    object-fit: cover;
+}
+.storyName{
+    font-size: 10px;
+    color: white;
+    margin-top: 4px;
+}
+#feedContainer{
+    height: 82%;
+    width: 100%;
+    /* background-color: rgba(0, 0, 0, 0.564); */
+    margin-top: .5rem;
+    /* border: 1px solid red; */
+}
+/* ///////////////////////// */
+.post{
+    height: 100%;
+    width: 100%;
+    /* border: 2px dashed yellow; */
+    box-sizing: border-box;
+}
+.accountInfo{
+    height: 7%;
+    width: 100%;
+    /* background-color: yellow; */
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    padding-inline: 1rem ;
+}
+.mainPost{
+     height: 64%;
+    width: 100%;
+    background-color: rgb(0, 255, 38);
+    background-image: url('https://images.pexels.com/photos/15525846/pexels-photo-15525846.jpeg');
+    background-size: cover;
+    background-position: center;
+
+    box-sizing: border-box;
+    margin-top: 3%;
+}
+.postFoot{
+     height: 26%;
+    width: 100%;
+    /* background-color: rgb(0, 174, 255); */
+    box-sizing: border-box;
+}
+/* //////////////////////////////// */
+.postAccountDp{
+    height: 1.6rem;
+    width: 1.6rem;
+    border-radius: 100%;
+    background-color: red;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeI83tTvha8UjUO1q6xv1Wgnnfl6zq8XcnBw&s");
+    background-position: center;
+    background-size: cover;
+}
+.accountInfo p{
+    margin-left: .5rem;
+    font-size: 11px;
+}
+.post3dots{
+     height: 1.2rem;
+    width: 1.2rem;
+    border-radius: 100%;
+    /* background-color: rgb(0, 60, 255); */
+    background-image: url('https://cdn-icons-png.flaticon.com/128/8212/8212729.png');
+    background-position: center;
+    background-size: contain;
+    display: flex;
+    justify-content: center;
+    color: white;
+    position: relative;
+    left: 10.5rem;
+}
+/* /////////////////////////// */
+.actionBtnPost{
+    height: 25%;
+    width: 100%;
+    /* background-color: hotpink; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding-inline: .8rem;
+}
+.lkcmsh{
+    /* background-color: rgb(242, 9, 48); */
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.postIcon{
+    height: 1.2rem;
+    width: 1.2rem;
+    /* border-radius: 100%; */
+    /* background-color: black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.postIcon img{
+    height: 17px;
+    filter: invert();
+}
+/* /////////////////////// */
+.descPost{
+    /* background-color: brown; */
+    height: 47%;
+    width: 100%;
+    /* margin-top: -.8rem; */
+    padding-block: 1px;
+    padding-inline: .8rem;
+    box-sizing: border-box;
+    line-height: 1px;
+    color: white;
+    line-height: 3px;
+}
+.descPost p:nth-child(1){
+    font-size: 12px;
+    font-weight: 800;
+}
+.descPost p:nth-child(2){
+    font-size: 8px;
+    margin-top: 13px;
+}
+.descPost p:nth-child(3){
+    font-size: 8px;
+    margin-top: 9px;
+    color: rgba(255, 255, 255, 0.705);
+}
+/* ///////////////////////////////// */
+.postCmnt{
+    /* background-color: rgb(42, 126, 165); */
+    /* border: 2px solid yellow; */
+    height: 20%;
+    width: 100%;
+    padding-inline: .7rem;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+.cmtProfileIcon{
+    height: 1rem;
+    width: 1rem;
+    border-radius: 100%;
+    background-color: white;
+}
+.cmtInput{
+    height: 1rem;
+    width: 13rem;
+    outline: none;
+    background: none;
+    border: none;
+    font-size: 10px;
+    color: white;
+    margin-left: .3rem;
+}
+.reactionGrp{
+    height: 1rem;
+    width: 4rem;
+    /* background-color: red; */
+    margin-left: .7rem;
+    display: flex;
+    justify-content: space-between;
+}
+.reactionBtn{
+    height: 1rem;
+    width: 1rem;
+    border-radius: 100%;
+    /* background-color: rgb(255, 0, 187); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.reactionBtn img{
+    height: 13px;
+}
+.postTime{
+    position: absolute;
+    font-size: 8px;
+    color:white;
+    bottom: 0px;
+    /* left: 4px; */
+}
